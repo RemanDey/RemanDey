@@ -1,0 +1,153 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage{cmap}                 % keeps PDF text selectable / ATS-readable
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[top=0.45in,bottom=0.4in,left=0.6in,right=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{HTML}{1F3A5F}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=accent,
+    linkcolor=accent,
+    pdftitle={Reman Dey - Resume},
+    pdfauthor={Reman Dey},
+    pdfsubject={Robotics, Machine Learning and Embedded Systems}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+
+\titleformat{\section}{\normalsize\bfseries\color{accent}}{}{0em}{}[{\color{accent}\titlerule}]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+\setlist[itemize]{leftmargin=1.2em, label=\textbullet, itemsep=0.5pt, topsep=1pt, parsep=0pt, partopsep=0pt}
+
+% \resumeEntry{Title}{Date}{Role / subtitle}{Right-hand detail}
+\newcommand{\resumeEntry}[4]{%
+    \textbf{#1}\hfill #2\par
+    \textit{#3}\hfill #4\par
+}
+
+% \resumeProject{Title}{Tech stack}{Links or date}
+\newcommand{\resumeProject}[3]{%
+    \textbf{#1} $\vert$ \textit{\small #2}\hfill {\small #3}\par
+}
+
+\newcommand{\entrygap}{\vspace{3pt}}
+
+\begin{document}
+
+% ---------- Header ----------
+\begin{center}
+    {\LARGE\bfseries\color{accent} Reman Dey}\\[3pt]
+    \small
+    \href{mailto:reman.airport@gmail.com}{reman.airport@gmail.com} \enspace$\vert$\enspace
+    \href{https://github.com/RemanDey}{github.com/RemanDey} \enspace$\vert$\enspace
+    \href{https://linkedin.com/in/remandey}{linkedin.com/in/remandey} \enspace$\vert$\enspace
+    \href{https://remandey.github.io/my-portfolio}{remandey.github.io/my-portfolio}\\[1pt]
+    Kolkata, West Bengal, India
+\end{center}
+
+% ---------- Summary ----------
+\section*{Summary}
+Engineering Physics undergraduate at IIT Mandi working across robotics, machine learning and embedded systems. Builds complete systems, from STM32 firmware and ROS~2 autonomy for a Mars rover to deployed AI applications.
+
+% ---------- Education ----------
+\section*{Education}
+\resumeEntry
+    {Indian Institute of Technology (IIT) Mandi}{Expected 2029}
+    {B.Tech in Engineering Physics}{CGPA: 9.54}
+
+% ---------- Experience ----------
+\section*{Experience}
+\resumeEntry
+    {Team Deimos, IIT Mandi Mars Rover Team}{May 2026 -- Present}
+    {Software Team Member}{\href{https://github.com/Team-Deimos-IIT-Mandi/rovercore}{rovercore}}
+\begin{itemize}
+    \item Wrote the fuel-trail follower from scratch, fitting a polynomial to the trail for predictive path planning.
+    \item Designed a custom Artificial Potential Field path planner after Nav2 proved too heavy for the onboard computer.
+    \item Developed autonomous hill-peak detection within a geofenced region, with 0.5~m positional accuracy.
+    \item Trained a basalt-rock detection model (76\% classification accuracy) to support geological surveys.
+    \item Built a \href{https://github.com/RemanDey/arc-night-mission}{ROS~2 mission pipeline} that runs five autonomous tasks through a state machine, with a web dashboard.
+\end{itemize}
+\entrygap
+\resumeEntry
+    {Centre for Human-Computer Interaction (CHCi), IIT Mandi}{June 2026 -- July 2026}
+    {Intern}{}
+\begin{itemize}
+    \item Analysed EMG signals to classify hand gestures for controlling a mobile rover.
+\end{itemize}
+\entrygap
+\resumeEntry
+    {Weather Models for the Himalayan Region, IIT Mandi}{May 2026 -- July 2026}
+    {Research Intern, under Prof.\ Sarita Azad}{}
+\begin{itemize}
+    \item Trained a Physics-Informed Neural Network (PINN) weather model to predict temperature.
+\end{itemize}
+
+% ---------- Projects ----------
+\section*{Projects}
+\resumeProject{GPS-Denied VTOL Quadrotor}{ROS~2, Nav2, ArduPilot, YOLOv8, SAM~2}{Aug -- Dec 2026 $\vert$ \href{https://github.com/DEEPAKSINGLA-byte/gps-denied-vtol}{Code} $\vert$ \href{https://youtu.be/y1GYuHiDs4U}{Flight} $\vert$ \href{https://youtu.be/bwV-gUs8EIc}{Sim}}
+\begin{itemize}
+    \item Co-developed for the Design Practicum course: a Pixhawk and Raspberry Pi drone streams LiDAR and camera data to a ROS~2 laptop for obstacle-aware planning and segmentation. It flew an autonomous square path among trees.
+    \item Validated across 26 simulated flights and real hardware, with 1.6~m drift over a 7-minute hover without GPS.
+\end{itemize}
+\entrygap
+\resumeProject{Semantic Mapping for Indoor Robots}{ROS~2 Humble, YOLO-seg, ByteTrack, Nav2, TF2}{Sept 2026 $\vert$ \href{https://github.com/RemanDey/interiit-robotics-practice}{Code} $\vert$ \href{https://youtu.be/6GfZZ-54O8o}{Demo}}
+\begin{itemize}
+    \item Built a perception node for a simulated TurtleBot~4 that segments and tracks objects, places them on a 3D map using depth data, and lets the robot navigate to a chosen object through Nav2.
+\end{itemize}
+\entrygap
+\resumeProject{JoSAA Counselling RAG Chatbot}{Python, FastAPI, ChromaDB, BM25, LLMs}{May 2026 $\vert$ \href{https://github.com/RemanDey/chatbot-josaa-backend-api}{Code} $\vert$ \href{https://chatbot-josaa-iitmandi-mirror.onrender.com/}{Live}}
+\begin{itemize}
+    \item Co-developed and deployed a chatbot answering admission queries from official IIT Mandi documents, using hybrid dense and keyword retrieval, cross-encoder reranking, confidence gating and automatic LLM failover.
+\end{itemize}
+\entrygap
+\resumeProject{Cardisoft: Coronary Artery Disease Prediction}{CatBoost, scikit-learn, FastAPI, React}{Oct 2026 $\vert$ \href{https://cardisoft.vercel.app}{Live}}
+\begin{itemize}
+    \item Co-developed a research prototype predicting CAD and stenosis in three arteries from 54 clinical inputs, with per-patient explanations; the CAD model reached 0.89 ROC-AUC on a 61-patient holdout set.
+\end{itemize}
+\entrygap
+\resumeProject{Shack--Hartmann Wavefront Sensing Pipeline}{Python, SciPy, Flask, Plotly}{June 2026 $\vert$ \href{https://github.com/RemanDey/bah2026}{Code}}
+\begin{itemize}
+    \item Built the simulator for a team entry in the Bharatiya Antariksh Hackathon (ISRO): generates atmospheric turbulence, reconstructs the wavefront from spot centroids and models closed-loop deformable-mirror correction.
+\end{itemize}
+\entrygap
+\resumeProject{6-DOF Robotic Arm Joint Control}{C, STM32F407, I\textsuperscript{2}C, DMA}{Apr 2026 $\vert$ \href{https://github.com/RemanDey/team-deimos-arm-control-track-c}{Code}}
+\begin{itemize}
+    \item Wrote timer-driven motor control firmware with absolute encoders on a multiplexed I\textsuperscript{2}C bus.
+\end{itemize}
+\entrygap
+\resumeProject{Open-Source Micro-Rover}{ESP8266, C++, Python, OpenCV}{May 2026 $\vert$ \href{https://github.com/RemanDey/micro-rover}{Code}}
+\begin{itemize}
+    \item Designed and documented a low-cost rover driven from a browser over Wi-Fi, with vision-based target tracking.
+\end{itemize}
+\entrygap
+\textbf{Earlier builds:} Tesla turbine (2020), hovercraft (2018) and free-space laser transceiver (2016).
+
+% ---------- Achievements ----------
+\section*{Achievements}
+\begin{itemize}
+    \item \textbf{2\textsuperscript{nd} place}, Zentej Hackathon (AI/ML track), for a model that distinguishes AI-generated faces from real ones.
+    \item \textbf{14\textsuperscript{th}} among 200 selected candidates, IIT Bombay Techfest theoretical submission on Aircraft Details.
+    \item \textbf{Dice score of 0.69} in the \href{https://www.kaggle.com/competitions/filament-segmentation-2026}{Solar Flare Filament Segmentation} Kaggle competition.
+\end{itemize}
+
+% ---------- Technical Skills ----------
+\section*{Technical Skills}
+\textbf{Languages:} Python, C++, C, JavaScript, HTML/CSS\par
+\textbf{Robotics:} ROS~2 Humble, Nav2, TF2, Gazebo, PX4, path planning, PID control\par
+\textbf{AI and Vision:} PyTorch, scikit-learn, CatBoost, OpenCV, YOLO, RAG, LLM APIs (Gemini, Groq)\par
+\textbf{Embedded:} STM32, ESP32, ESP8266, Arduino, Raspberry Pi, PCB prototyping\par
+\textbf{Web and Tools:} FastAPI, Flask, React, Docker, Git, Linux
+
+\end{document}

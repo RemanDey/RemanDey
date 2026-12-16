@@ -1,0 +1,38 @@
+name: Update profile README
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # daily, after the snake animation
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+    paths:
+      - scripts/update_profile.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh stats and recent projects
+        run: python3 scripts/update_profile.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit changes
+        run: |
+          git add README.md assets/telemetry.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile stats"
+          git pull --rebase
+          git push
