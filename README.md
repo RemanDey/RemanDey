@@ -117,9 +117,9 @@ Proof that it all worked at least once, with the camera on.
 **Fresh off the channel**
 
 <!-- VIDEOS:START -->
+- [Autonomous UAV Maze Exploration with Human Mapping](https://youtu.be/QCpkPOnU6uw) (16 Dec 2026)
 - [Autonomous Rover(Swerve Drive) \| YOLO + SAM Based Object Detection &amp; Spatial Mapping in ROS 2](https://youtu.be/vFaJKrA662Q) (23 Nov 2026)
 - [Real-Time Autonomous Outdoor Drone Exploration &amp; Mapping \| ROS 2 + Explore Lite](https://youtu.be/y1GYuHiDs4U) (21 Nov 2026)
-- [ROS 2 Autonomous Drone \| SLAM, Explore Lite &amp; Real-Time Mapping](https://youtu.be/bwV-gUs8EIc) (21 Nov 2026)
 <!-- VIDEOS:END -->
 
 ## Recently pushed
