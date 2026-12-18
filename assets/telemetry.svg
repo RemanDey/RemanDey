@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img" aria-labelledby="t d">
 <title id="t">GitHub telemetry for Reman Dey</title>
-<desc id="d">756 contributions in the last year, current streak 1 days, longest streak 11 days, 71 public projects.</desc>
+<desc id="d">756 contributions in the last year, current streak 0 days, longest streak 11 days, 71 public projects.</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#c9d1d9}
 .n{font-size:34px;font-weight:700;fill:#f0f6fc}.l{font-size:14px;fill:#9da7b3}
@@ -15,7 +15,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <rect x=".5" y=".5" width="999" height="399" rx="12" fill="none" stroke="#30363d"/>
 <text class="n" x="40" y="62">756</text>
 <text class="l" x="40" y="86">contributions, last 12 months</text>
-<text class="n" x="280" y="62">1</text>
+<text class="n" x="280" y="62">0</text>
 <text class="l" x="280" y="86">day current streak</text>
 <text class="n" x="520" y="62">11</text>
 <text class="l" x="520" y="86">day longest streak</text>
