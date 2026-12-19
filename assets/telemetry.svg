@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img" aria-labelledby="t d">
 <title id="t">GitHub telemetry for Reman Dey</title>
-<desc id="d">756 contributions in the last year, current streak 0 days, longest streak 11 days, 71 public projects.</desc>
+<desc id="d">740 contributions in the last year, current streak 0 days, longest streak 11 days, 70 public projects.</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#c9d1d9}
 .n{font-size:34px;font-weight:700;fill:#f0f6fc}.l{font-size:14px;fill:#9da7b3}
@@ -13,13 +13,13 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 </style>
 <rect width="1000" height="400" rx="12" fill="#0d1117"/>
 <rect x=".5" y=".5" width="999" height="399" rx="12" fill="none" stroke="#30363d"/>
-<text class="n" x="40" y="62">756</text>
+<text class="n" x="40" y="62">740</text>
 <text class="l" x="40" y="86">contributions, last 12 months</text>
 <text class="n" x="280" y="62">0</text>
 <text class="l" x="280" y="86">day current streak</text>
 <text class="n" x="520" y="62">11</text>
 <text class="l" x="520" y="86">day longest streak</text>
-<text class="n" x="760" y="62">71</text>
+<text class="n" x="760" y="62">70</text>
 <text class="l" x="760" y="86">public projects</text>
 <path d="M40 112H960" stroke="#21262d"/>
 <text class="h" x="40" y="145">Contributions per week</text>
@@ -41,20 +41,20 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <path class="b v" style="animation-delay:252ms" d="M254.0 350v-5.1q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v5.1z"/>
 <path class="b v" style="animation-delay:264ms" d="M264.2 350v-43.9q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v43.9z"/>
 <path class="b v" style="animation-delay:276ms" d="M274.3 350v-157.0q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v157.0z"/>
-<path class="b v" style="animation-delay:288ms" d="M284.5 350v-29.3q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v29.3z"/>
+<path class="b v" style="animation-delay:288ms" d="M284.5 350v-11.5q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v11.5z"/>
 <path class="b v" style="animation-delay:300ms" d="M294.7 350v-60.0q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v60.0z"/>
-<path class="b v" style="animation-delay:312ms" d="M304.9 350v-127.9q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v127.9z"/>
+<path class="b v" style="animation-delay:312ms" d="M304.9 350v-126.3q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v126.3z"/>
 <path class="b v" style="animation-delay:324ms" d="M315.1 350v-30.9q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v30.9z"/>
 <path class="b v" style="animation-delay:336ms" d="M325.3 350v-53.6q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v53.6z"/>
 <text class="s" x="335.5" y="370">Jul</text>
 <path class="b v" style="animation-delay:348ms" d="M335.5 350v-3.5q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v3.5z"/>
-<path class="b v" style="animation-delay:360ms" d="M345.7 350v-14.8q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v14.8z"/>
+<path class="b v" style="animation-delay:360ms" d="M345.7 350v-13.2q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v13.2z"/>
 <path class="b v" style="animation-delay:384ms" d="M366.0 350v-13.2q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v13.2z"/>
 <path class="b v" style="animation-delay:396ms" d="M376.2 350v-60.0q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v60.0z"/>
 <path class="b v" style="animation-delay:408ms" d="M386.4 350v-29.3q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v29.3z"/>
 <path class="b v" style="animation-delay:420ms" d="M396.6 350v-39.0q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v39.0z"/>
 <path class="b v" style="animation-delay:432ms" d="M406.8 350v-29.3q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v29.3z"/>
-<path class="b v" style="animation-delay:444ms" d="M417.0 350v-50.3q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v50.3z"/>
+<path class="b v" style="animation-delay:444ms" d="M417.0 350v-45.5q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v45.5z"/>
 <text class="s" x="427.2" y="370">Sep</text>
 <path class="b v" style="animation-delay:456ms" d="M427.2 350v-30.9q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v30.9z"/>
 <path class="b v" style="animation-delay:468ms" d="M437.4 350v-26.1q0 -3.0 3.0 -3.0h2.2q3.0 0 3.0 3.0v26.1z"/>
@@ -75,20 +75,20 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <text class="h" x="640" y="145">Projects using each language</text>
 <text class="l" x="640" y="184">Python</text>
 <rect class="b w" style="animation-delay:0ms" x="765" y="172" width="160.0" height="15" rx="4"/>
-<text class="l" x="934.0" y="184">39</text>
+<text class="l" x="934.0" y="184">38</text>
 <text class="l" x="640" y="217">HTML</text>
 <rect class="b w" style="animation-delay:80ms" x="765" y="205" width="160.0" height="15" rx="4"/>
-<text class="l" x="934.0" y="217">39</text>
+<text class="l" x="934.0" y="217">38</text>
 <text class="l" x="640" y="250">CSS</text>
-<rect class="b w" style="animation-delay:160ms" x="765" y="238" width="82.1" height="15" rx="4"/>
-<text class="l" x="856.1" y="250">20</text>
+<rect class="b w" style="animation-delay:160ms" x="765" y="238" width="80.0" height="15" rx="4"/>
+<text class="l" x="854.0" y="250">19</text>
 <text class="l" x="640" y="283">JavaScript</text>
-<rect class="b w" style="animation-delay:240ms" x="765" y="271" width="61.5" height="15" rx="4"/>
-<text class="l" x="835.5" y="283">15</text>
+<rect class="b w" style="animation-delay:240ms" x="765" y="271" width="58.9" height="15" rx="4"/>
+<text class="l" x="832.9" y="283">14</text>
 <text class="l" x="640" y="316">Jupyter Notebook</text>
-<rect class="b w" style="animation-delay:320ms" x="765" y="304" width="20.5" height="15" rx="4"/>
-<text class="l" x="794.5" y="316">5</text>
+<rect class="b w" style="animation-delay:320ms" x="765" y="304" width="21.1" height="15" rx="4"/>
+<text class="l" x="795.1" y="316">5</text>
 <text class="l" x="640" y="349">C++</text>
-<rect class="b w" style="animation-delay:400ms" x="765" y="337" width="16.4" height="15" rx="4"/>
-<text class="l" x="790.4" y="349">4</text>
+<rect class="b w" style="animation-delay:400ms" x="765" y="337" width="16.8" height="15" rx="4"/>
+<text class="l" x="790.8" y="349">4</text>
 </svg>
