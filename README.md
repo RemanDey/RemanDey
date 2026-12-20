@@ -10,13 +10,27 @@
 
 </div>
 
-Hi, I'm Reman! I study Engineering Physics at **IIT Mandi**, so when a robot falls over, I can at least explain why with equations.
+Hi, I'm Reman! I study Engineering Physics at **IIT Mandi** and write robot autonomy software: ROS 2 navigation, perception, and the glue that holds them together. I build for **[Team Deimos](https://github.com/Team-Deimos-IIT-Mandi)**, our Mars rover team, and for the **[Robotronics Club](https://github.com/the-robotronics-club)**'s drones.
 
-I write autonomy software for **[Team Deimos](https://github.com/Team-Deimos-IIT-Mandi)**, our Mars rover team. When the ground gets boring, I work on drones, from a [GPS-denied quadrotor](https://github.com/DEEPAKSINGLA-byte/gps-denied-vtol) to the [Robotronics Club's quadcopter stack](https://github.com/the-robotronics-club/Quadcopter).
+## What I do
 
-```cpp
-while (alive) { build(); debug(); deploy(); repeat(); }  // no exit condition found
-```
+| | |
+|:--|:--|
+| **Robot autonomy** | Navigation, path planning and mission state machines with ROS 2 Humble, Nav2 and TF2 |
+| **Perception** | Detection, segmentation and 3D semantic mapping with PyTorch, OpenCV, YOLO and SAM 2 |
+| **Drones and simulation** | GPS-denied flight with PX4, ArduPilot and Gazebo |
+| **Embedded** | Motor control and sensors on STM32, ESP32, ESP8266, Arduino and Raspberry Pi; PCB prototyping |
+| **Machine learning and apps** | scikit-learn, CatBoost, RAG and the Gemini API, served with FastAPI, Flask and React |
+| **Languages and tools** | Python · C++ · C · JavaScript · HTML/CSS · Docker · Git · Linux |
+
+## Code I build with other people
+
+| Project | What it is | My part |
+|:--|:--|:--|
+| [**gps-denied-vtol**](https://github.com/DEEPAKSINGLA-byte/gps-denied-vtol) | Autonomous quadrotor that flies without GPS (MIT licensed) | Co-developer |
+| [**rovercore**](https://github.com/Team-Deimos-IIT-Mandi/rovercore) | Team Deimos's ROS 2 autonomy stack | Trail follower ([#1](https://github.com/Team-Deimos-IIT-Mandi/rovercore/pull/1)), project documentation ([#4](https://github.com/Team-Deimos-IIT-Mandi/rovercore/pull/4)) |
+| [**Quadcopter**](https://github.com/the-robotronics-club/Quadcopter) | The Robotronics Club's ROS 2 and PX4 stack for indoor flight | Top contributor by commits, in a team of five |
+| [**Semantic mapping**](https://github.com/RemanDey/interiit-robotics-practice) | A TurtleBot 4 that maps objects in 3D, then drives to the one you pick | Main developer, in a team of three |
 
 ## Mission: Mars rover
 
@@ -40,6 +54,15 @@ A VTOL quadrotor that finds its way and dodges obstacles **without GPS**, co-dev
 - Drifted 1.6 m in a 7-minute hover without GPS. The target was 5 cm, so we're not done yet
 - Flew 26 times in simulation, where crashing is free. We took full advantage
 
+## From lasers to Mars rovers
+
+<img src="assets/timeline.svg" width="100%" alt="Project timeline: Laser transceiver (2016), Hovercraft (2018), Tesla turbine (2020), 6-DOF robot arm (Apr 2026), Mars rover (May 2026), Wavefront sensing (Jun 2026), Semantic mapping (Sep 2026), GPS-denied drone (Aug–Dec 2026)" />
+
+## Research
+
+- **Weather models for the Himalayan region**, IIT Mandi (May to July 2026, under Prof. Sarita Azad): trained a physics-informed neural network to predict temperature
+- **Centre for Human-Computer Interaction**, IIT Mandi (June to July 2026): classified hand gestures from EMG signals to drive a mobile rover
+
 ## Please press the buttons
 
 These are live. Try to break them, and tell me if you do.
@@ -53,23 +76,6 @@ These are live. Try to break them, and tell me if you do.
 
 <sub>Some of these live on free hosting and nap between visitors. Give them a minute to wake up.</sub>
 
-<details>
-<summary><b>Hardware and physics builds (things you can trip over)</b></summary>
-<br/>
-
-| Project | What it is |
-|:--|:--|
-| [**Micro-rover**](https://github.com/RemanDey/micro-rover) | Low-cost ESP8266 rover driven from a browser over Wi-Fi, with full build documentation |
-| [**6-DOF arm control**](https://github.com/RemanDey/team-deimos-arm-control-track-c) | STM32F407 joint control. Every encoder wanted the same I²C address, so a multiplexer keeps the peace |
-| [**Wavefront sensing**](https://github.com/RemanDey/bah2026) | Shack-Hartmann adaptive optics simulator, built for ISRO's Bharatiya Antariksh Hackathon |
-| [**Line-following robot**](https://github.com/RemanDey/line-following-robot) | Arduino, five IR sensors, a PID loop and exactly one job |
-| [**IMU mouse**](https://github.com/RemanDey/imu-mouse) | Turns a phone's gyroscope into an air mouse, for when the desk is too far away |
-| **Tesla turbine** (2020) | A turbine with no blades. Viscosity and the boundary layer do all the work |
-| **Hovercraft** (2018) | Working hovercraft designed from fluid dynamics first principles |
-| **Laser transceiver** (2016) | Free-space optical link between a laser transmitter and receiver |
-
-</details>
-
 ## Demo reel
 
 Proof that it all worked at least once, with the camera on.
@@ -79,14 +85,22 @@ Proof that it all worked at least once, with the camera on.
 | [![Maze exploration drone video](https://img.youtube.com/vi/QCpkPOnU6uw/mqdefault.jpg)](https://youtu.be/QCpkPOnU6uw) | [![Mars rover tool mapping video](https://img.youtube.com/vi/vFaJKrA662Q/mqdefault.jpg)](https://youtu.be/vFaJKrA662Q) | [![Semantic navigation video](https://img.youtube.com/vi/6GfZZ-54O8o/mqdefault.jpg)](https://youtu.be/6GfZZ-54O8o) |
 | Better at mazes than I am. Simulated, with human detection and live mapping | Never loses a wrench. Swerve drive in simulation, with YOLO + SAM | Ask for a chair and it drives to the chair, using its own [semantic map](https://github.com/RemanDey/interiit-robotics-practice) |
 
+<details>
+<summary><b>More videos (the deleted scenes)</b></summary>
+<br/>
+
 | Drone delivery fleet | Segment anything you describe | Cardisoft walkthrough |
 |:--:|:--:|:--:|
 | [![Drone fleet simulator video](https://img.youtube.com/vi/_6_5bGKiucE/mqdefault.jpg)](https://youtu.be/_6_5bGKiucE) | [![Text-based segmentation video](https://img.youtube.com/vi/Y62N2Kmhm80/mqdefault.jpg)](https://youtu.be/Y62N2Kmhm80) | [![Cardisoft video](https://img.youtube.com/vi/PAXuFJdadwM/mqdefault.jpg)](https://youtu.be/PAXuFJdadwM) |
 | Ten simulated drones, one live dashboard, zero tips expected | You type it, the model finds it | Machine learning with a lot of heart. In 3D |
 
-<details>
-<summary><b>More videos (the deleted scenes)</b></summary>
-<br/>
+**Fresh off the channel**
+
+<!-- VIDEOS:START -->
+- [Autonomous UAV Maze Exploration with Human Mapping](https://youtu.be/QCpkPOnU6uw) (16 Dec 2026)
+- [Autonomous Rover(Swerve Drive) \| YOLO + SAM Based Object Detection &amp; Spatial Mapping in ROS 2](https://youtu.be/vFaJKrA662Q) (23 Nov 2026)
+- [Real-Time Autonomous Outdoor Drone Exploration &amp; Mapping \| ROS 2 + Explore Lite](https://youtu.be/y1GYuHiDs4U) (21 Nov 2026)
+<!-- VIDEOS:END -->
 
 **Rovers and navigation**
 - [Building a semantic map in Gazebo](https://youtu.be/hlkvebxDmKA)
@@ -114,15 +128,34 @@ Proof that it all worked at least once, with the camera on.
 
 </details>
 
-**Fresh off the channel**
+## Achievements
 
-<!-- VIDEOS:START -->
-- [Autonomous UAV Maze Exploration with Human Mapping](https://youtu.be/QCpkPOnU6uw) (16 Dec 2026)
-- [Autonomous Rover(Swerve Drive) \| YOLO + SAM Based Object Detection &amp; Spatial Mapping in ROS 2](https://youtu.be/vFaJKrA662Q) (23 Nov 2026)
-- [Real-Time Autonomous Outdoor Drone Exploration &amp; Mapping \| ROS 2 + Explore Lite](https://youtu.be/y1GYuHiDs4U) (21 Nov 2026)
-<!-- VIDEOS:END -->
+- 🥈 **2nd place**, Zentej Hackathon (AI/ML track), for detecting AI-generated faces
+- ✈️ **14th of 200** selected candidates, IIT Bombay Techfest theoretical submission on Aircraft Details
+- ☀️ **0.69 Dice score**, [Solar Flare Filament Segmentation](https://www.kaggle.com/competitions/filament-segmentation-2026) on Kaggle
 
-## Recently pushed
+## More
+
+<details>
+<summary><b>Hardware and physics builds (things you can trip over)</b></summary>
+<br/>
+
+| Project | What it is |
+|:--|:--|
+| [**Micro-rover**](https://github.com/RemanDey/micro-rover) | Low-cost ESP8266 rover driven from a browser over Wi-Fi, with full build documentation |
+| [**6-DOF arm control**](https://github.com/RemanDey/team-deimos-arm-control-track-c) | STM32F407 joint control. Every encoder wanted the same I²C address, so a multiplexer keeps the peace |
+| [**Wavefront sensing**](https://github.com/RemanDey/bah2026) | Shack-Hartmann adaptive optics simulator, built for ISRO's Bharatiya Antariksh Hackathon |
+| [**Line-following robot**](https://github.com/RemanDey/line-following-robot) | Arduino, five IR sensors, a PID loop and exactly one job |
+| [**IMU mouse**](https://github.com/RemanDey/imu-mouse) | Turns a phone's gyroscope into an air mouse, for when the desk is too far away |
+| **Tesla turbine** (2020) | A turbine with no blades. Viscosity and the boundary layer do all the work |
+| **Hovercraft** (2018) | Working hovercraft designed from fluid dynamics first principles |
+| **Laser transceiver** (2016) | Free-space optical link between a laser transmitter and receiver |
+
+</details>
+
+<details>
+<summary><b>Recently pushed</b></summary>
+<br/>
 
 Updated daily by a script, because of course I automated it.
 
@@ -136,6 +169,8 @@ Updated daily by a script, because of course I automated it.
 | [**predicting-smartphone-addiction**](https://github.com/RemanDey/predicting-smartphone-addiction) | Predicting smartphone addiction thorigh machine learning | Jupyter Notebook | 5&nbsp;Aug&nbsp;2026 |
 <!-- RECENT:END -->
 
+</details>
+
 ## Telemetry
 
 All systems nominal. The snake is fed daily.
@@ -146,22 +181,6 @@ All systems nominal. The snake is fed daily.
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RemanDey/RemanDey/output/github-contribution-grid-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/RemanDey/RemanDey/output/github-contribution-grid-snake.svg" width="100%" alt="Snake eating the contribution graph" />
 </picture>
-
-## Toolbox
-
-| | |
-|:--|:--|
-| **Languages** | Python · C++ · C · JavaScript · HTML/CSS |
-| **Robotics** | ROS 2 Humble · Nav2 · TF2 · Gazebo · PX4 |
-| **AI and vision** | PyTorch · scikit-learn · CatBoost · OpenCV · YOLO · RAG · Gemini API |
-| **Embedded** | STM32 · ESP32 · ESP8266 · Arduino · Raspberry Pi · PCB prototyping |
-| **Web and tools** | FastAPI · Flask · React · Docker · Git · Linux |
-
-## Achievements
-
-- 🥈 **2nd place**, Zentej Hackathon (AI/ML track), for detecting AI-generated faces
-- ✈️ **14th of 200** selected candidates, IIT Bombay Techfest theoretical submission on Aircraft Details
-- ☀️ **0.69 Dice score**, [Solar Flare Filament Segmentation](https://www.kaggle.com/competitions/filament-segmentation-2026) on Kaggle
 
 ---
 
