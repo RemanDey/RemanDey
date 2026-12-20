@@ -9,6 +9,7 @@ Uses only the standard library. In GitHub Actions it authenticates with
 GITHUB_TOKEN; locally, without that variable, it goes through the gh CLI:
     python3 scripts/update_profile.py
 """
+import base64
 import json
 import os
 import re
@@ -108,6 +109,17 @@ def streaks(days):
     return current, longest
 
 
+def font_css():
+    """JetBrains Mono as inline @font-face rules: images on GitHub cannot load web fonts."""
+    rules = []
+    for name, weight in (("Regular", "400"), ("Bold", "600 700")):
+        data = (ROOT / "assets" / "fonts" / f"JetBrainsMono-{name}.woff2").read_bytes()
+        rules.append("@font-face{font-family:'JBM Embedded';font-weight:" + weight
+                     + ";src:url(data:font/woff2;base64,"
+                     + base64.b64encode(data).decode() + ") format('woff2')}")
+    return "\n".join(rules)
+
+
 def render_svg(calendar, repos):
     weeks = [
         (week["contributionDays"][0]["date"],
@@ -129,9 +141,9 @@ def render_svg(calendar, repos):
     add(f'<desc id="d">{calendar["totalContributions"]} contributions in the last year, '
         f'current streak {current} days, longest streak {longest} days, '
         f'{len(repos)} public projects.</desc>')
-    add("""<style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#c9d1d9}
-.n{font-size:34px;font-weight:700;fill:#f0f6fc}.l{font-size:14px;fill:#9da7b3}
+    add("<style>\n" + font_css() + """
+text{font-family:'JBM Embedded','JetBrains Mono',monospace;fill:#c9d1d9}
+.n{font-size:34px;font-weight:700;fill:#f0f6fc}.l{font-size:13px;fill:#9da7b3}
 .h{font-size:15px;font-weight:600;fill:#f0f6fc}.s{font-size:13px;fill:#9da7b3}
 .b{fill:#e06c3b;transform-box:fill-box}
 .v{transform-origin:bottom;animation:up .7s ease-out both}
@@ -187,11 +199,11 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
     top = languages[0][1] if languages else 1
     for i, (name, count) in enumerate(languages):
         y = 172 + i * 33
-        bar = max(6, count / top * 160)
+        bar = max(6, count / top * 140)
         add(f'<text class="l" x="640" y="{y + 12}">{escape(name)}</text>')
-        add(f'<rect class="b w" style="animation-delay:{i * 80}ms" x="765" y="{y}" '
+        add(f'<rect class="b w" style="animation-delay:{i * 80}ms" x="785" y="{y}" '
             f'width="{bar:.1f}" height="15" rx="4"/>')
-        add(f'<text class="l" x="{765 + bar + 9:.1f}" y="{y + 12}">{count}</text>')
+        add(f'<text class="l" x="{785 + bar + 9:.1f}" y="{y + 12}">{count}</text>')
     add("</svg>")
     return "\n".join(out) + "\n"
 

@@ -2,11 +2,11 @@
 
 <img src="assets/header.svg" width="100%" alt="Reman Dey. Engineering Physics at IIT Mandi, software for the Team Deimos Mars rover, and autonomous drones." />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-e06c3b?style=for-the-badge)](https://remandey.github.io/my-portfolio)
-[![Resume](https://img.shields.io/badge/Resume-1f3a5f?style=for-the-badge)](resume.pdf)
-[![YouTube](https://img.shields.io/badge/YouTube-c4302b?style=for-the-badge)](https://www.youtube.com/@reman_dey)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://linkedin.com/in/remandey)
-[![Email](https://img.shields.io/badge/Email-30363d?style=for-the-badge)](mailto:reman.airport@gmail.com)
+[![Portfolio](assets/badges/portfolio.svg)](https://remandey.github.io/my-portfolio)
+[![Resume](assets/badges/resume.svg)](resume.pdf)
+[![YouTube](assets/badges/youtube.svg)](https://www.youtube.com/@reman_dey)
+[![LinkedIn](assets/badges/linkedin.svg)](https://linkedin.com/in/remandey)
+[![Email](assets/badges/email.svg)](mailto:reman.airport@gmail.com)
 
 </div>
 
